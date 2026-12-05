@@ -1,0 +1,80 @@
+STREET FIGHTER II - ARCADE RESTORATION
+Release notes: every change in every release, newest first
+==========================================================================
+
+Both editions (standard and MSU-1) get every change unless a line says
+otherwise. Downloads: https://github.com/R1chP1mp/sf2-snes-release
+
+
+v1.0 (build 048) - first public release
+--------------------------------------------------------------------------
+  Game modes
+  * CHAMPION ON/OFF in OPTION MODE (the old hidden code still works, and
+    the menu can now turn it off). Champion mode adds a mirror match as
+    fight 8, as in the arcade Champion Edition; the CPU fighter wears
+    the colours you did not pick.
+  * Star speeds: on GAME START press left/right for 0-4 stars (SF2
+    Turbo's pacing). 0 stars plays exactly like the original. FastROM
+    keeps the fights free of slowdown at every speed.
+
+  Bonus stages
+  * Barrel bonus stage (from SNES SF2 Turbo); rolling barrels knock you
+    down.
+  * Bonus stages come after wins 3, 6 and 9: car, bricks, barrels.
+  * Close attacks on the barrels (Ryu's axe kick, close fierce and the
+    rest), as in SF2 Turbo.
+
+  Presentation
+  * Arcade attract intro: the street-scene fight before the title, with
+    the arcade's intro music lead-in. Start skips it.
+  * Versus screen remade with the arcade's layout and timing.
+  * Black continue screen with an arcade-style countdown.
+  * SF2 Turbo's redrawn win poses for Ryu, Ken, Honda, Bison, Balrog
+    and Vega, also in the ending picture (Ken's V-sign).
+  * "STREET FIGHTER II" with its space in the staff roll.
+
+  Animation
+  * Arcade-correct moves and missing frames ported from SNES SF2 Turbo
+    and SSF2 (e.g. Ryu's strong punch, Guile's and Honda's turnarounds,
+    Guile's Flash Kick tuck, Chun-Li's Lightning Legs, Sagat's low
+    Tiger Shot wind-up), all on SF2's own timing: every fighter's
+    attacks and hit reactions, the bosses included, play as in SF2.
+  * Walk-back animations for Ryu, Ken, Blanka, Guile, Chun-Li,
+    Zangief and Dhalsim; Balrog walks back as in the arcade.
+
+  Throws
+  * SF2 Turbo's throws: Bison's upright grab, Honda's kick hold and
+    Zangief's toward + forward throw.
+  * Ryu's and Ken's shoulder throw has the arcade's flat step, with
+    every opponent in place.
+
+  Music
+  * Heavy-damage music: when a fighter drops to a third of their health,
+    the stage theme switches to the arcade's faster "pinch" song (all 12
+    stages).
+  * OPTION MODE > MUSIC: ARCADE (default, heavy-damage songs) or NORMAL
+    (the original SNES speed-up). Standard edition only.
+  * The heavy-damage songs are in the music test as "H" entries.
+  * MSU-1 edition: CD-quality arcade music through MSU-1 (45 tracks),
+    with arcade behaviour. Sound effects still come from the SNES sound
+    chip.
+
+  Sound
+  * Restored voices and sounds: continue countdown, world-map plane and
+    country sounds, "You win", "You lose", "Perfect".
+  * SF2 Turbo boss voices for Bison, Balrog and Vega.
+  * Special-move voices at one pitch for every punch, as in SF2 Turbo.
+  * Dhalsim's stage elephants trumpet at the end of a round, as in SF2
+    Turbo.
+
+  Bug fixes (vs. the original SNES release)
+  * Two fighters' special-move voices no longer cut each other off
+    (e.g. two Hadokens thrown together both play in full).
+  * Champion mode could only be turned on with a hidden code, which a
+    cold boot could wipe and only a power cycle could undo.
+  * Several moves had wrong or missing frames compared with the arcade.
+  * Sounds the original dropped now play: block sounds under player 2's
+    voices, both hits of a trade, and stage sounds (statue breaks,
+    fireball clashes) during a KO cry.
+  * Heavy damage only sped up the theme instead of playing the arcade's
+    heavy-damage songs.
