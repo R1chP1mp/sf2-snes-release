@@ -108,6 +108,7 @@ Also by RichPimp: [*Street Fighter II Turbo* Arcade Restoration](https://github.
 - **Intermission sounds** restored with SF2 Turbo's samples:
   - the continue countdown voice;
   - the plane and country sounds on the world map;
+  - the arcade's sound with each boss portrait that appears on the world map (SF2's own effect, unused there before);
   - "You win", "You lose" and "Perfect".
 - **Boss voices** from SF2 Turbo: Bison's Psycho Crusher, Balrog's dash grunt and Vega's wall-leap yell.
 - **Special-move voices** at one pitch for every punch, as in SF2 Turbo.
