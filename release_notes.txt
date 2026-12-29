@@ -6,6 +6,21 @@ Both editions (standard and MSU-1) get every change unless a line says
 otherwise. Downloads: https://github.com/R1chP1mp/sf2-snes-release
 
 
+v1.2 (build 051)
+--------------------------------------------------------------------------
+  Animation
+  * Vega's claw stays on his hand. In v1.0 and v1.1 the poses ported from
+    SF2 Turbo (his win pose, some jumps, punches, crouching attacks and
+    his get-up) could draw it in the wrong place.
+
+  Sound
+  * The world map plays the arcade's sound with each boss portrait that
+    appears (Balrog, Vega and Sagat). It is SF2's own sound effect; the
+    original SNES game showed the portraits silently.
+
+  The MSU-1 music tracks are the same as in v1.0.
+
+
 v1.1 (build 049)
 --------------------------------------------------------------------------
   Graphics
